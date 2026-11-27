@@ -357,6 +357,17 @@
       "tallas": [
         "S"
       ]
+    },
+    {
+      "identificador": "TG-0034",
+      "imagen": "TG-0034.png",
+      "nombre": "Chaqueta deportiva blanca de manga larga con cuello alto y cierre frontal",
+      "categoria": "Ropa deportiva",
+      "precio_lista_shein": 38690,
+      "precio_venta": 34990,
+      "tallas": [
+        "S"
+      ]
     }
   ]
 }
