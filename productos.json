@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "instrucciones": "Cada producto debe tener su imagen subida al mismo repositorio. El campo imagen debe coincidir exactamente con la ruta del archivo. precio_venta se calcula usando el precio tachado/lista de SHEIN menos 10%, nunca el precio promocional actual.",
   "productos": [
     {
@@ -367,6 +367,39 @@
       "precio_venta": 34990,
       "tallas": [
         "S"
+      ]
+    },
+    {
+      "identificador": "TG-0035",
+      "imagen": "TG-0035.png",
+      "nombre": "Top bandeau básico",
+      "categoria": "Blusas y Tops",
+      "precio_venta": 10990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Rosado",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
       ]
     }
   ]
