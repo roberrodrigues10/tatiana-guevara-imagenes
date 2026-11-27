@@ -335,6 +335,17 @@
         "Marfil",
         "Rosado"
       ]
+    },
+    {
+      "identificador": "TG-0032",
+      "imagen": "TG-0032.png",
+      "nombre": "Top halter negro texturizado de escote alto",
+      "categoria": "Blusas y Tops",
+      "precio_lista_shein": 26690,
+      "precio_venta": 23990,
+      "tallas": [
+        "S"
+      ]
     }
   ]
 }
