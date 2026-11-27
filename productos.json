@@ -346,6 +346,17 @@
       "tallas": [
         "S"
       ]
+    },
+    {
+      "identificador": "TG-0033",
+      "imagen": "TG-0033.png",
+      "nombre": "Chaqueta deportiva rosa pálido con cierre frontal y cuello alto",
+      "categoria": "Ropa deportiva",
+      "precio_lista_shein": 43990,
+      "precio_venta": 39990,
+      "tallas": [
+        "S"
+      ]
     }
   ]
 }
