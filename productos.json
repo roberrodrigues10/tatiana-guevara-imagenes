@@ -401,6 +401,39 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0036",
+      "imagen": "TG-0036.png",
+      "nombre": "Top corto asimétrico acanalado de un hombro",
+      "categoria": "Blusas y Tops",
+      "precio_venta": 17990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Taupe",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
