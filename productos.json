@@ -530,6 +530,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0043",
+      "imagen": "TG-0043.png",
+      "nombre": "Camiseta corta Hawaii Beach con ribetes fucsia",
+      "categoria": "Blusas y Tops",
+      "precio_lista_shein": 25090,
+      "precio_venta": 22990,
+      "variantes": [
+        {
+          "color": "Rosado",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
