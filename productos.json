@@ -470,6 +470,48 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0041",
+      "imagen": "TG-0041.png",
+      "nombre": "Top corto de tiras",
+      "categoria": "Blusas y Tops",
+      "precio_lista_shein": 9898,
+      "precio_venta": 8990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Rayas blanco y negro",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Animal print",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
