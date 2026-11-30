@@ -434,6 +434,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0039",
+      "imagen": "TG-0039.png",
+      "nombre": "Corset albaricoque de encaje con tirantes y cierre frontal",
+      "categoria": "Corsetería",
+      "precio_lista_shein": 36890,
+      "precio_venta": 32990,
+      "variantes": [
+        {
+          "color": "Albaricoque",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
