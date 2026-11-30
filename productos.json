@@ -451,7 +451,8 @@
           ],
           "disponible": true
         }
-      ]
+      ],
+      "fecha_ingreso": "2026-11-30T15:00:00-05:00"
     },
     {
       "identificador": "TG-0040",
@@ -469,7 +470,8 @@
           ],
           "disponible": true
         }
-      ]
+      ],
+      "fecha_ingreso": "2026-11-30T15:00:00-05:00"
     },
     {
       "identificador": "TG-0041",
@@ -511,7 +513,8 @@
           ],
           "disponible": true
         }
-      ]
+      ],
+      "fecha_ingreso": "2026-11-30T15:00:00-05:00"
     },
     {
       "identificador": "TG-0042",
@@ -529,7 +532,8 @@
           ],
           "disponible": true
         }
-      ]
+      ],
+      "fecha_ingreso": "2026-11-30T15:00:00-05:00"
     },
     {
       "identificador": "TG-0043",
@@ -547,7 +551,8 @@
           ],
           "disponible": true
         }
-      ]
+      ],
+      "fecha_ingreso": "2026-11-30T15:00:00-05:00"
     }
   ]
 }
