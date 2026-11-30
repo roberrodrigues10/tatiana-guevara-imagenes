@@ -452,6 +452,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0040",
+      "imagen": "TG-0040.png",
+      "nombre": "Vestido corto negro halter con cintura fruncida y falda de volantes",
+      "categoria": "Vestidos",
+      "precio_lista_shein": 66000,
+      "precio_venta": 58990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
