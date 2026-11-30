@@ -512,6 +512,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0042",
+      "imagen": "TG-0042.png",
+      "nombre": "Short negro de tiro alto con dobladillo",
+      "categoria": "Pantalones y Shorts",
+      "precio_lista_shein": 39490,
+      "precio_venta": 35990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
