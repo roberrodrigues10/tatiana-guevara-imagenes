@@ -106,6 +106,7 @@ module.exports = async function handler(req, res) {
 
     const entry = {
       imagen: imagePath,
+      fecha_ingreso: new Date().toISOString(),
       nombre: title,
       categoria: category || "Pendiente de clasificar",
       tallas: Array.isArray(details.tallas) ? details.tallas.map(String) : [],
