@@ -590,39 +590,32 @@
         }
       ]
     },
+   
+{
+  "identificador": "TG-0046",
+  "imagen": "TG-0046.png",
+  "nombre": "Top corto halter con lazo al cuello y fruncido",
+  "categoria": "Blusas y Tops",
+  "precio_lista_shein": 14230,
+  "precio_venta": 12990,
+  "variantes": [
     {
-      "identificador": "TG-0046",
-      "imagen": "TG-0046.png",
-      "nombre": "Top corto halter con lazo al cuello y fruncido",
-      "categoria": "Blusas y Tops",
-      "precio_lista_shein": 14230,
-      "precio_venta": 12990,
-      "variantes": [
-        {
-          "color": "Negro",
-          "imagenes": [],
-          "tallas": [
-            "XS"
-          ],
-          "disponible": true
-        },
-        {
-          "color": "Café",
-          "imagenes": [],
-          "tallas": [
-            "XS"
-          ],
-          "disponible": true
-        },
-        {
-          "color": "Beige",
-          "imagenes": [],
-          "tallas": [
-            "XS"
-          ],
-          "disponible": true
-        }
-      ]
+      "color": "Negro",
+      "imagenes": ["TG-0046-Negro.png"],
+      "tallas": ["XS"],
+      "disponible": true
+    },
+    {
+      "color": "Café",
+      "imagenes": ["TG-0046-Cafe.png"],
+      "tallas": ["XS"],
+      "disponible": true
+    },
+    {
+      "color": "Beige",
+      "imagenes": ["TG-0046-Beige.png"],
+      "tallas": ["XS"],
+      "disponible": true
     }
   ]
 }
