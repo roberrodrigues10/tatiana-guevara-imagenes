@@ -571,6 +571,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0045",
+      "imagen": "TG-0045.png",
+      "nombre": "Pantalón negro de pierna ancha",
+      "categoria": "Pantalones y Shorts",
+      "precio_lista_shein": 79990,
+      "precio_venta": 79990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
