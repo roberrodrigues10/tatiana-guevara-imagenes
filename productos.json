@@ -553,6 +553,24 @@
         }
       ],
       "fecha_ingreso": "2026-11-30T15:00:00-05:00"
+    },
+    {
+      "identificador": "TG-0044",
+      "imagen": "TG-0044.png",
+      "nombre": "Vestido corto halter con falda de volantes",
+      "categoria": "Vestidos",
+      "precio_lista_shein": 61990,
+      "precio_venta": 61990,
+      "variantes": [
+        {
+          "color": "Azul cielo",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
