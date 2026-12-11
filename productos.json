@@ -650,6 +650,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0048",
+      "imagen": "TG-0048.png",
+      "nombre": "Corset strapless de encaje con bordado calado",
+      "categoria": "Corsetería",
+      "precio_lista_shein": 55590,
+      "precio_venta": 49990,
+      "variantes": [
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
