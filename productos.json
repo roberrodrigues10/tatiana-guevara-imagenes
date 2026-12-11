@@ -668,6 +668,58 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0049",
+      "imagen": "TG-0049.png",
+      "nombre": "Conjunto de algodón a rayas con top halter y short",
+      "categoria": "Conjuntos",
+      "precio_lista_shein": 50190,
+      "precio_venta": 44990,
+      "variantes": [
+        {
+          "color": "Gris",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Rosado",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Azul",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Verde",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Amarillo",
+          "imagenes": [
+            "TG-0049-Amarillo.png"
+          ],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
