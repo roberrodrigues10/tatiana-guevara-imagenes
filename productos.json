@@ -720,6 +720,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0050",
+      "imagen": "TG-0050.png",
+      "nombre": "Short falda blanco con volantes en capas",
+      "categoria": "Pantalones y Shorts",
+      "precio_lista_shein": 45990,
+      "precio_venta": 45990,
+      "variantes": [
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
