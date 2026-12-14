@@ -756,6 +756,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0052",
+      "imagen": "TG-0052.png",
+      "nombre": "Top halter rojo con escote profundo y abertura frontal",
+      "categoria": "Blusas y Tops",
+      "precio_lista_shein": 20990,
+      "precio_venta": 20990,
+      "variantes": [
+        {
+          "color": "Rojo",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
