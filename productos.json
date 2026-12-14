@@ -792,6 +792,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0054",
+      "imagen": "TG-0054.png",
+      "nombre": "Vestido corto amarillo a rayas con escote halter",
+      "categoria": "Vestidos",
+      "precio_lista_shein": 39990,
+      "precio_venta": 39990,
+      "variantes": [
+        {
+          "color": "Amarillo",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
