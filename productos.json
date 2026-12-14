@@ -738,6 +738,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0051",
+      "imagen": "TG-0051.png",
+      "nombre": "Falda-short blanca con cintura ancha y volantes",
+      "categoria": "Pantalones y Shorts",
+      "precio_lista_shein": 47990,
+      "precio_venta": 47990,
+      "variantes": [
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
