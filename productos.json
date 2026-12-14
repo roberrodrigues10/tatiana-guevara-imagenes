@@ -774,6 +774,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0053",
+      "imagen": "TG-0053.png",
+      "nombre": "Vestido corto azul marino de tirantes halter y falda de volantes",
+      "categoria": "Vestidos",
+      "precio_lista_shein": 45990,
+      "precio_venta": 45990,
+      "variantes": [
+        {
+          "color": "Azul marino",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
