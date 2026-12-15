@@ -846,6 +846,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0057",
+      "imagen": "TG-0057.png",
+      "nombre": "Vestido corto rojo de escote cuadrado y falda amplia",
+      "categoria": "Vestidos",
+      "precio_lista_shein": 49990,
+      "precio_venta": 49990,
+      "variantes": [
+        {
+          "color": "Rojo",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
