@@ -890,8 +890,10 @@
           "disponible": true
         },
         {
-          "color": "Amarillo claro",
-          "imagenes": [],
+          "color": "Amarillo",
+          "imagenes": [
+            "TG-0058-Amarillo.png"
+          ],
           "tallas": [
             "S"
           ],
