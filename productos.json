@@ -828,6 +828,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0056",
+      "imagen": "TG-0056.png",
+      "nombre": "Vestido corto amarillo claro strapless con fruncido y falda de volantes",
+      "categoria": "Vestidos",
+      "precio_lista_shein": 51990,
+      "precio_venta": 51990,
+      "variantes": [
+        {
+          "color": "Amarillo claro",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
