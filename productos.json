@@ -864,6 +864,40 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0058",
+      "imagen": "TG-0058.png",
+      "nombre": "Top de tirantes con estampados veraniegos",
+      "categoria": "Blusas y Tops",
+      "precio_lista_shein": 17000,
+      "precio_venta": 17000,
+      "variantes": [
+        {
+          "color": "Rosado",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Amarillo claro",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
