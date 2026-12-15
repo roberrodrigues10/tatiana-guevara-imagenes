@@ -810,6 +810,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0055",
+      "imagen": "TG-0055.png",
+      "nombre": "Corset amarillo de encaje con escote corazón y abertura superior",
+      "categoria": "Corsetería",
+      "precio_lista_shein": 44990,
+      "precio_venta": 44990,
+      "variantes": [
+        {
+          "color": "Amarillo",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
