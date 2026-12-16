@@ -1080,6 +1080,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0069",
+      "imagen": "TG-0069.png",
+      "nombre": "Corset café estructurado con escote corazón",
+      "categoria": "Corsetería",
+      "precio_lista_shein": 49990,
+      "precio_venta": 49990,
+      "variantes": [
+        {
+          "color": "Café",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
