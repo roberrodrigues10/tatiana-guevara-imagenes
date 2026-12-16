@@ -1044,6 +1044,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0067",
+      "imagen": "TG-0067.png",
+      "nombre": "Top celeste halter cruzado con drapeado frontal",
+      "categoria": "Blusas y Tops",
+      "precio_lista_shein": 32990,
+      "precio_venta": 32990,
+      "variantes": [
+        {
+          "color": "Celeste",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
