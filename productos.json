@@ -1098,6 +1098,31 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0070",
+      "imagen": "TG-0070.png",
+      "nombre": "Conjunto de pijama satinada a rayas con camisa y short",
+      "categoria": "Pijamas",
+      "precio_venta": 33990,
+      "variantes": [
+        {
+          "color": "Rosado",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
