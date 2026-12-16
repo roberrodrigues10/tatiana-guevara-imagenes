@@ -936,6 +936,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0061",
+      "imagen": "TG-0061.png",
+      "nombre": "Vestido corto amarillo claro de tirantes finos y falda con vuelo",
+      "categoria": "Vestidos",
+      "precio_lista_shein": 46990,
+      "precio_venta": 46990,
+      "variantes": [
+        {
+          "color": "Amarillo claro",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
