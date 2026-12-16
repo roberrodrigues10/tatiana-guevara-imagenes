@@ -918,6 +918,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0060",
+      "imagen": "TG-0060.png",
+      "nombre": "Top deportivo negro de manga larga con escote cruzado",
+      "categoria": "Blusas y Tops",
+      "precio_lista_shein": 32990,
+      "precio_venta": 32990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
