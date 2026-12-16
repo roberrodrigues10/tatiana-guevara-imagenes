@@ -1008,6 +1008,48 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0065",
+      "imagen": "TG-0065.png",
+      "nombre": "Body asimétrico de un hombro con tiras largas",
+      "categoria": "Bodies",
+      "precio_lista_shein": 28990,
+      "precio_venta": 28990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Café",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Vinotinto",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
