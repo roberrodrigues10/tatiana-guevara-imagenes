@@ -972,6 +972,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0063",
+      "imagen": "TG-0063.png",
+      "nombre": "Conjunto de pijama rosado con estampado de moñitos y encaje",
+      "categoria": "Pijamas",
+      "precio_lista_shein": 43990,
+      "precio_venta": 43990,
+      "variantes": [
+        {
+          "color": "Rosa",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
