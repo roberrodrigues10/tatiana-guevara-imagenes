@@ -954,6 +954,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0062",
+      "imagen": "TG-0062.png",
+      "nombre": "Jean wide leg azul claro con destellos brillantes",
+      "categoria": "Pantalones y Shorts",
+      "precio_lista_shein": 91990,
+      "precio_venta": 91990,
+      "variantes": [
+        {
+          "color": "Azul claro",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
