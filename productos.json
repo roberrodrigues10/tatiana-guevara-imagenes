@@ -1062,6 +1062,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0068",
+      "imagen": "TG-0068.png",
+      "nombre": "Short de jean negro de tiro alto",
+      "categoria": "Pantalones y Shorts",
+      "precio_lista_shein": 51990,
+      "precio_venta": 51990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
