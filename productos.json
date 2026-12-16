@@ -900,6 +900,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0059",
+      "imagen": "TG-0059.png",
+      "nombre": "Body negro de escote redondo y espalda descubierta con encaje",
+      "categoria": "Bodies",
+      "precio_lista_shein": 26990,
+      "precio_venta": 26990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
