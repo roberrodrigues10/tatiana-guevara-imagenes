@@ -1026,6 +1026,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0066",
+      "imagen": "TG-0066.png",
+      "nombre": "Blusa blanca asimétrica de un hombro con mangas amplias",
+      "categoria": "Blusas y Tops",
+      "precio_lista_shein": 39990,
+      "precio_venta": 39990,
+      "variantes": [
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
