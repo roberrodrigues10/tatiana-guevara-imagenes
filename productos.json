@@ -990,6 +990,24 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0064",
+      "imagen": "TG-0064.png",
+      "nombre": "Body blanco asimétrico con detalle de argollas doradas y cintura fruncida",
+      "categoria": "Bodies",
+      "precio_lista_shein": 31990,
+      "precio_venta": 31990,
+      "variantes": [
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
