@@ -1123,6 +1123,23 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0071",
+      "imagen": "TG-0071.png",
+      "nombre": "Corsé negro de encaje floral con transparencias",
+      "categoria": "Corsetería",
+      "precio_venta": 25990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
