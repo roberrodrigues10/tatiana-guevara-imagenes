@@ -1292,7 +1292,7 @@
     {
       "identificador": "TG-0079",
       "imagen": "TG-0079.png",
-      "nombre": "Conjunto short blanco con blusa halter y volantes",
+      "nombre": "Conjunto short blanco puro con blusa halter y volantes",
       "categoria": "Conjuntos",
       "precio_venta": 61990,
       "variantes": [
@@ -1304,7 +1304,8 @@
           ],
           "disponible": true
         }
-      ]
+      ],
+      "fecha_ingreso": "2026-12-17T18:42:00-05:00"
     }
   ]
 }
