@@ -1208,6 +1208,23 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0076",
+      "imagen": "TG-0076.png",
+      "nombre": "Corsé negro estructurado con escote corazón",
+      "categoria": "Corsetería",
+      "precio_venta": 44990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
