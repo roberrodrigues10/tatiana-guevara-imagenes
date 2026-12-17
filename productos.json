@@ -1157,6 +1157,23 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0073",
+      "imagen": "TG-0073.png",
+      "nombre": "Conjunto short vino tinto con blusa halter y volantes",
+      "categoria": "Conjuntos",
+      "precio_venta": 61990,
+      "variantes": [
+        {
+          "color": "Vino tinto",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
