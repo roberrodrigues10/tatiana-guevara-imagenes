@@ -1225,6 +1225,23 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0077",
+      "imagen": "TG-0077.png",
+      "nombre": "Body negro halter con escote profundo",
+      "categoria": "Bodies",
+      "precio_venta": 24990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
