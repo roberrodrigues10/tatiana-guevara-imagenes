@@ -1140,6 +1140,23 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0072",
+      "imagen": "TG-0072.png",
+      "nombre": "Conjunto short azul celeste con blusa halter y volantes",
+      "categoria": "Conjuntos",
+      "precio_venta": 61990,
+      "variantes": [
+        {
+          "color": "Azul celeste",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
