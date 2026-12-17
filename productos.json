@@ -1306,6 +1306,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-17T18:42:00-05:00"
+    },
+    {
+      "identificador": "TG-0080",
+      "imagen": "TG-0080.png",
+      "nombre": "Conjunto short café con blusa halter y volantes",
+      "categoria": "Conjuntos",
+      "precio_venta": 61990,
+      "variantes": [
+        {
+          "color": "Café",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-17T18:42:00-05:00"
     }
   ]
 }
