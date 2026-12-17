@@ -1174,6 +1174,23 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0074",
+      "imagen": "TG-0074.png",
+      "nombre": "Conjunto café de top ajustado con short",
+      "categoria": "Conjuntos",
+      "precio_venta": 27990,
+      "variantes": [
+        {
+          "color": "Café",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
