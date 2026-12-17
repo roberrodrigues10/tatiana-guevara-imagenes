@@ -1242,6 +1242,23 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0078",
+      "imagen": "TG-0078.png",
+      "nombre": "Conjunto marfil de blusa halter peplum y pantalón palazzo",
+      "categoria": "Conjuntos",
+      "precio_venta": 51990,
+      "variantes": [
+        {
+          "color": "Marfil",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
