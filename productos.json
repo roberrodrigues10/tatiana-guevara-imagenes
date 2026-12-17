@@ -1324,6 +1324,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-17T18:42:00-05:00"
+    },
+    {
+      "identificador": "TG-0081",
+      "imagen": "TG-0081.png",
+      "nombre": "Enterizo corto vino tinto halter con escote drapeado",
+      "categoria": "Enterizos",
+      "precio_venta": 61990,
+      "variantes": [
+        {
+          "color": "Vino tinto",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-17T18:42:00-05:00"
     }
   ]
 }
