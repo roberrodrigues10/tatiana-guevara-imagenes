@@ -1191,6 +1191,23 @@
           "disponible": true
         }
       ]
+    },
+    {
+      "identificador": "TG-0075",
+      "imagen": "TG-0075.png",
+      "nombre": "Body negro de manga corta y cuello redondo",
+      "categoria": "Bodies",
+      "precio_venta": 29990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        }
+      ]
     }
   ]
 }
