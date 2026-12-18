@@ -1378,6 +1378,40 @@
         }
       ],
       "fecha_ingreso": "2026-12-17T18:42:00-05:00"
+    },
+    {
+      "identificador": "TG-0084",
+      "imagen": "TG-0084.png",
+      "nombre": "Body de tiras delgadas",
+      "categoria": "Bodies",
+      "precio_venta": 26990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Café oscuro",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        },
+        {
+          "color": "Rosado claro",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-17T18:42:00-05:00"
     }
   ]
 }
