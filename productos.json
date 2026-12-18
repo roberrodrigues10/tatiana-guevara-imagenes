@@ -1412,6 +1412,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-17T18:42:00-05:00"
+    },
+    {
+      "identificador": "TG-0085",
+      "imagen": "TG-0085.png",
+      "nombre": "Body café de manga larga con escote bardot",
+      "categoria": "Bodies",
+      "precio_venta": 36990,
+      "variantes": [
+        {
+          "color": "Café",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-17T18:42:00-05:00"
     }
   ]
 }
