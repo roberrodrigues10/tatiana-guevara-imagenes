@@ -1430,6 +1430,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-17T18:42:00-05:00"
+    },
+    {
+      "identificador": "TG-0086",
+      "imagen": "TG-0086.png",
+      "nombre": "Panty moldeador sin costuras de control abdominal",
+      "categoria": "Fajas y moldeadores",
+      "precio_venta": 29990,
+      "variantes": [
+        {
+          "color": "Café oscuro",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-17T18:42:00-05:00"
     }
   ]
 }
