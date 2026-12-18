@@ -1448,6 +1448,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-17T18:42:00-05:00"
+    },
+    {
+      "identificador": "TG-0087",
+      "imagen": "TG-0087.png",
+      "nombre": "Body marfil con ribete café de tiras delgadas",
+      "categoria": "Bodies",
+      "precio_venta": 26990,
+      "variantes": [
+        {
+          "color": "Marfil",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-17T18:42:00-05:00"
     }
   ]
 }
