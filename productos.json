@@ -1466,6 +1466,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-17T18:42:00-05:00"
+    },
+    {
+      "identificador": "TG-0088",
+      "imagen": "TG-0088.png",
+      "nombre": "Top blanco bandeau con mangas largas",
+      "categoria": "Tops",
+      "precio_venta": 23990,
+      "variantes": [
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-18T19:45:00-05:00"
     }
   ]
 }
