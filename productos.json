@@ -1484,6 +1484,78 @@
         }
       ],
       "fecha_ingreso": "2026-12-18T19:45:00-05:00"
+    },
+    {
+      "identificador": "TG-0089",
+      "imagen": "TG-0089.png",
+      "nombre": "Top tipo corsé desmontable de encaje amarillo",
+      "categoria": "Corsetería",
+      "precio_venta": 39990,
+      "variantes": [
+        {
+          "color": "Amarillo",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-18T19:45:00-05:00"
+    },
+    {
+      "identificador": "TG-0090",
+      "imagen": "TG-0090.png",
+      "nombre": "Top tipo corsé desmontable de encaje celeste",
+      "categoria": "Corsetería",
+      "precio_venta": 39990,
+      "variantes": [
+        {
+          "color": "Celeste",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-18T19:45:00-05:00"
+    },
+    {
+      "identificador": "TG-0091",
+      "imagen": "TG-0091.png",
+      "nombre": "Top tipo corsé desmontable de encaje negro",
+      "categoria": "Corsetería",
+      "precio_venta": 39990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-18T19:45:00-05:00"
+    },
+    {
+      "identificador": "TG-0092",
+      "imagen": "TG-0092.png",
+      "nombre": "Top tipo corsé desmontable de encaje blanco",
+      "categoria": "Corsetería",
+      "precio_venta": 39990,
+      "variantes": [
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-18T19:45:00-05:00"
     }
   ]
 }
