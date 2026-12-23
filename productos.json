@@ -1574,6 +1574,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-23T03:43:00-05:00"
+    },
+    {
+      "identificador": "TG-0094",
+      "imagen": "TG-0094.png",
+      "nombre": "Vestido de baño entero amarillo con copas y tiras delgadas",
+      "categoria": "Vestidos de baño",
+      "precio_venta": 37990,
+      "variantes": [
+        {
+          "color": "Amarillo claro",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-23T03:45:00-05:00"
     }
   ]
 }
