@@ -1556,6 +1556,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-18T19:45:00-05:00"
+    },
+    {
+      "identificador": "TG-0093",
+      "imagen": "TG-0093.png",
+      "nombre": "Vestido de baño entero strapless amarillo",
+      "categoria": "Vestidos de baño",
+      "precio_venta": 34990,
+      "variantes": [
+        {
+          "color": "Amarillo",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-23T03:43:00-05:00"
     }
   ]
 }
