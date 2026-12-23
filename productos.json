@@ -1592,6 +1592,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-23T03:45:00-05:00"
+    },
+    {
+      "identificador": "TG-0095",
+      "imagen": "TG-0095.png",
+      "nombre": "Body café strapless con banda al cuello",
+      "categoria": "Bodies",
+      "precio_venta": 34990,
+      "variantes": [
+        {
+          "color": "Café",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-23T03:47:00-05:00"
     }
   ]
 }
