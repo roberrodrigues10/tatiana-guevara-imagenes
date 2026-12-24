@@ -1664,6 +1664,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-24T00:00:00-05:00"
+    },
+    {
+      "identificador": "TG-0102",
+      "imagen": "TG-0102.png",
+      "nombre": "Corsé blanco de encaje floral con escote ilusión",
+      "categoria": "Corsetería",
+      "precio_venta": 40000,
+      "variantes": [
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "S"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-24T00:00:00-05:00"
     }
   ]
 }
