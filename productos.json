@@ -1610,6 +1610,42 @@
         }
       ],
       "fecha_ingreso": "2026-12-23T03:47:00-05:00"
+    },
+    {
+      "identificador": "TG-0099",
+      "imagen": "TG-0099.png",
+      "nombre": "Body café de tiras delgadas",
+      "categoria": "Bodies",
+      "precio_venta": 28990,
+      "variantes": [
+        {
+          "color": "Café",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-24T00:00:00-05:00"
+    },
+    {
+      "identificador": "TG-0100",
+      "imagen": "TG-0100.png",
+      "nombre": "Blusa blanca de manga larga con tiras cruzadas en la cintura",
+      "categoria": "Tops",
+      "precio_venta": 29990,
+      "variantes": [
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-24T00:00:00-05:00"
     }
   ]
 }
