@@ -1646,6 +1646,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-24T00:00:00-05:00"
+    },
+    {
+      "identificador": "TG-0101",
+      "imagen": "TG-0101.png",
+      "nombre": "Falda corta de mezclilla negra",
+      "categoria": "Faldas",
+      "precio_venta": 61990,
+      "variantes": [
+        {
+          "color": "Negro",
+          "imagenes": [],
+          "tallas": [
+            "L"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-24T00:00:00-05:00"
     }
   ]
 }
