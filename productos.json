@@ -1700,6 +1700,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-24T00:00:00-05:00"
+    },
+    {
+      "identificador": "TG-0104",
+      "imagen": "TG-0104.png",
+      "nombre": "Conjunto azul de dos piezas con top bandeau de lazo y falda de volantes",
+      "categoria": "Conjuntos",
+      "precio_venta": 30990,
+      "variantes": [
+        {
+          "color": "Azul celeste",
+          "imagenes": [],
+          "tallas": [
+            "XS"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-24T00:00:00-05:00"
     }
   ]
 }
