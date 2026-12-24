@@ -1682,6 +1682,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-24T00:00:00-05:00"
+    },
+    {
+      "identificador": "TG-0103",
+      "imagen": "TG-0103.png",
+      "nombre": "Falda blanca corta de doble volante con cintura ajustable",
+      "categoria": "Faldas",
+      "precio_venta": 44990,
+      "variantes": [
+        {
+          "color": "Blanco",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-24T00:00:00-05:00"
     }
   ]
 }
