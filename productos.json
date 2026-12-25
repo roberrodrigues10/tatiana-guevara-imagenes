@@ -1754,6 +1754,24 @@
         }
       ],
       "fecha_ingreso": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "identificador": "TG-0107",
+      "imagen": "TG-0107.png",
+      "nombre": "Top marrón tejido acanalado tipo halter con bajo en punta",
+      "categoria": "Tops",
+      "precio_venta": 23990,
+      "variantes": [
+        {
+          "color": "Marrón",
+          "imagenes": [],
+          "tallas": [
+            "M"
+          ],
+          "disponible": true
+        }
+      ],
+      "fecha_ingreso": "2026-12-25T00:00:00-05:00"
     }
   ]
 }
